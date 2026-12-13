@@ -27,3 +27,7 @@ To keep the extension installed, copy the built `YAMLPreviewer.app` to `/Applica
 
 - `YAMLPreviewer/`: the host app
 - `YAMLPreviewExtension/`: the Quick Look extension. `PreviewViewController.swift` reads the file and `YAMLHighlighter.swift` colours it.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
