@@ -6,14 +6,73 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B44695302F5DAD8500F73DB6 /* Quartz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B446952F2F5DAD8500F73DB6 /* Quartz.framework */; };
+		B446953C2F5DAD8500F73DB6 /* YAMLPreviewExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B446952D2F5DAD8500F73DB6 /* YAMLPreviewExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B446953A2F5DAD8500F73DB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B44695122F5DACF200F73DB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B446952C2F5DAD8500F73DB6;
+			remoteInfo = YAMLPreviewExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B44695412F5DAD8500F73DB6 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B446953C2F5DAD8500F73DB6 /* YAMLPreviewExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		B446951A2F5DACF200F73DB6 /* YAMLPreviewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YAMLPreviewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B446952D2F5DAD8500F73DB6 /* YAMLPreviewExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = YAMLPreviewExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B446952F2F5DAD8500F73DB6 /* Quartz.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Quartz.framework; path = System/Library/Frameworks/Quartz.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B44695502F5DAD8500F73DB6 /* Exceptions for "YAMLPreviewer" folder in "YAMLPreviewer" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B44695192F5DACF200F73DB6 /* YAMLPreviewer */;
+		};
+		B446953D2F5DAD8500F73DB6 /* Exceptions for "YAMLPreviewExtension" folder in "YAMLPreviewExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B446952C2F5DAD8500F73DB6 /* YAMLPreviewExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B446951C2F5DACF200F73DB6 /* YAMLPreviewer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B44695502F5DAD8500F73DB6 /* Exceptions for "YAMLPreviewer" folder in "YAMLPreviewer" target */,
+			);
 			path = YAMLPreviewer;
+			sourceTree = "<group>";
+		};
+		B44695312F5DAD8500F73DB6 /* YAMLPreviewExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B446953D2F5DAD8500F73DB6 /* Exceptions for "YAMLPreviewExtension" folder in "YAMLPreviewExtension" target */,
+			);
+			path = YAMLPreviewExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +85,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B446952A2F5DAD8500F73DB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B44695302F5DAD8500F73DB6 /* Quartz.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +100,8 @@
 			isa = PBXGroup;
 			children = (
 				B446951C2F5DACF200F73DB6 /* YAMLPreviewer */,
+				B44695312F5DAD8500F73DB6 /* YAMLPreviewExtension */,
+				B446952E2F5DAD8500F73DB6 /* Frameworks */,
 				B446951B2F5DACF200F73DB6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +110,17 @@
 			isa = PBXGroup;
 			children = (
 				B446951A2F5DACF200F73DB6 /* YAMLPreviewer.app */,
+				B446952D2F5DAD8500F73DB6 /* YAMLPreviewExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B446952E2F5DAD8500F73DB6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B446952F2F5DAD8500F73DB6 /* Quartz.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +133,12 @@
 				B44695162F5DACF200F73DB6 /* Sources */,
 				B44695172F5DACF200F73DB6 /* Frameworks */,
 				B44695182F5DACF200F73DB6 /* Resources */,
+				B44695412F5DAD8500F73DB6 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B446953B2F5DAD8500F73DB6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				B446951C2F5DACF200F73DB6 /* YAMLPreviewer */,
@@ -69,6 +149,28 @@
 			productName = YAMLPreviewer;
 			productReference = B446951A2F5DACF200F73DB6 /* YAMLPreviewer.app */;
 			productType = "com.apple.product-type.application";
+		};
+		B446952C2F5DAD8500F73DB6 /* YAMLPreviewExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B446953E2F5DAD8500F73DB6 /* Build configuration list for PBXNativeTarget "YAMLPreviewExtension" */;
+			buildPhases = (
+				B44695292F5DAD8500F73DB6 /* Sources */,
+				B446952A2F5DAD8500F73DB6 /* Frameworks */,
+				B446952B2F5DAD8500F73DB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B44695312F5DAD8500F73DB6 /* YAMLPreviewExtension */,
+			);
+			name = YAMLPreviewExtension;
+			packageProductDependencies = (
+			);
+			productName = YAMLPreviewExtension;
+			productReference = B446952D2F5DAD8500F73DB6 /* YAMLPreviewExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +183,9 @@
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					B44695192F5DACF200F73DB6 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					B446952C2F5DAD8500F73DB6 = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -100,12 +205,20 @@
 			projectRoot = "";
 			targets = (
 				B44695192F5DACF200F73DB6 /* YAMLPreviewer */,
+				B446952C2F5DAD8500F73DB6 /* YAMLPreviewExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		B44695182F5DACF200F73DB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B446952B2F5DAD8500F73DB6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +235,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B44695292F5DAD8500F73DB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B446953B2F5DAD8500F73DB6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B446952C2F5DAD8500F73DB6 /* YAMLPreviewExtension */;
+			targetProxy = B446953A2F5DAD8500F73DB6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		B44695242F5DACF300F73DB6 /* Debug */ = {
@@ -258,6 +386,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YAMLPreviewer/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainNibFile = MainMenu;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -291,6 +420,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YAMLPreviewer/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainNibFile = MainMenu;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -305,6 +435,66 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B446953F2F5DAD8500F73DB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RZ98Z922GV;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YAMLPreviewExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YAML Preview";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.mclachlan.YAMLPreviewer.YAMLPreviewExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B44695402F5DAD8500F73DB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RZ98Z922GV;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YAMLPreviewExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YAML Preview";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.mclachlan.YAMLPreviewer.YAMLPreviewExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -328,6 +518,15 @@
 			buildConfigurations = (
 				B44695272F5DACF300F73DB6 /* Debug */,
 				B44695282F5DACF300F73DB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B446953E2F5DAD8500F73DB6 /* Build configuration list for PBXNativeTarget "YAMLPreviewExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B446953F2F5DAD8500F73DB6 /* Debug */,
+				B44695402F5DAD8500F73DB6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
